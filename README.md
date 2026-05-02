@@ -208,3 +208,4 @@ curl "http://localhost:8080/api/notas?nota1=6.0&nota2=3.0&nota3=2.0"
 # Tipo incorrecto
 curl "http://localhost:8080/api/notas?nota1=hola&nota2=3.0&nota3=2.0"
 ```
+# notas_API
